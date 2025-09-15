@@ -1,0 +1,111 @@
+/* ADD PAGE */
+.add {
+    width: 100%;
+    min-height: calc(100vh - 50px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.add form {
+    background-color: rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    height: auto;
+    width: 100%;
+    max-width: 1000px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+}
+
+/* Text Fields */
+.add form .text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    flex: 1;
+    margin-right: 20px;
+    box-sizing: border-box;
+}
+
+.add form .text input,
+.add form .text textarea {
+    width: 100%;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    padding: 10px;
+    font-size: 1.1rem;
+    box-sizing: border-box;
+}
+
+.add form .text input:first-child {
+    font-family: 'Pacifico', cursive;
+}
+
+.add form .text input:last-child {
+    font-family: 'Dancing Script', cursive;
+    font-weight: 700;
+}
+
+.add form .text textarea {
+    height: 180px;
+    font-family: 'Arvo', serif;
+    font-size: 1rem;
+    resize: vertical;
+}
+
+/* Buttons */
+.add form .button {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    flex: 0 0 60px;
+}
+
+.add form .button button,
+.add form .button label {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    outline: none;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.add form .button button {
+    background-color: lightgreen;
+}
+
+.add form .button label {
+    background-color: rgb(255, 231, 159);
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .add form {
+        flex-direction: column;
+        height: auto;
+    }
+    .add form .text {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+    .add form .button {
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 10px;
+    }
+}

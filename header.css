@@ -1,0 +1,78 @@
+.header {
+    margin-top: 70px;
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.header img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+/* Başlıklar overlay */
+.header h1, 
+.header h3 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+/* Ana başlık */
+.header h1 {
+    top: 30px; /* ekranına göre ayarlayabilirsin */
+    font-family: 'Pacifico', cursive;
+    font-size: 4rem;
+    color: white;
+    text-shadow: 
+        0px 0px 3px rgba(0,0,0,0.4),
+        0px 0px 5px rgba(0,0,0,0.4),
+        0px 0px 10px rgba(0,0,0,0.4);
+}
+
+/* Alt başlık */
+.header h3 {
+    top: 120px; /* ekranına göre ayarlayabilirsin */
+    font-family: 'Satisfy', cursive;
+    font-size: 2.5rem;
+    color: white;
+    text-shadow: 0px 0px 3px rgba(0,0,0,0.6);
+}
+/* scroll */
+.header {
+    transform: translateX(-30px);
+    transition: all 0.5s;
+opacity: 0;;
+}
+.header.active {
+    transform: translateX(0px);
+    opacity: 1;
+
+
+}
+.header h1, 
+.header h3 {
+    position: absolute;
+    
+    transform: translateY(-20px);
+    transition: all 0.5s;
+    opacity: 0;
+    
+ }
+.header.active h1, 
+.header.active h3 {
+    position: absolute;
+    transform: translateY(0px);
+    opacity: 1;
+    
+ }
+ .header.active h3 {
+    transition-delay: 0.3s;
+    position: absolute;
+    transform: translateY(0px);
+    
+ }
+
